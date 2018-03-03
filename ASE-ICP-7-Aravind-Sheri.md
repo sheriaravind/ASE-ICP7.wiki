@@ -1,6 +1,8 @@
 ASE ICP-7
-Name : Aravind Sheri, Class_Id - 36, Team - 10-2
+Name : Aravind Sheri, Class_Id - 36, Team - 10-2 ,
+
 Technical Partner - Name : Sharath, Class -id : 13, Team: 10-2
+
 Wiki Page Link - https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP%237-:-Firebase-Login-and-Storage-using-Ionic-Framework
 
 Problem Statement:
@@ -26,3 +28,7 @@ Steps involved in creating the app:
    the user.
 
 Below are the Screenshots of the Application:
+![Application In Android Mobile](https://raw.githubusercontent.com/sheriaravind/ASE-ICP7/master/Images/Screenshot_2018-03-02-23-08-50-318.jpeg)
+![Login with User Email](https://raw.githubusercontent.com/sheriaravind/ASE-ICP7/master/Images/Screenshot_2018-03-02-23-09-15-623.jpeg)
+![Secure Area with Existing images](https://raw.githubusercontent.com/sheriaravind/ASE-ICP7/master/Images/Screenshot_2018-03-02-23-09-22-866.jpeg)
+![Uploading Image to Firebase storage](https://raw.githubusercontent.com/sheriaravind/ASE-ICP7/master/Images/Screenshot_2018-03-02-23-11-11-478.jpeg)
