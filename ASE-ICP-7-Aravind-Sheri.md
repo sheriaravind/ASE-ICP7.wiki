@@ -1,1 +1,23 @@
 Name : Aravind Sheri, Class_Id - 36, Team - 10-2
+
+Problem Statement:
+1. Create a Firebase account enable authentication using email and password
+2. Make changes to the code to save image to the users respective account 
+
+Steps involved in creating the app:
+1. Created a new project(FirebaseImageLoad) in Firebase and added the web app to the project created in Brackets.
+2. Added API key, Domain, Storage Key to the project in Brackets.
+3. Enabled the Email Authentication in the Firebase so that user can register through email and able to login into the app 
+   and use various services provided.
+4. Registered through email so that a user will be added in the authentication and will allow us to login into the app 
+   using these credentials while registering.
+5. We can run the application on both web and android supported devices as the application is developed using IONIC 
+   Framework.
+6. We can run the application using ionic build android, ionic cordova run android in our android phone or android 
+   supporting device.
+7. When we login into the app we will be directed to Secure area where we can take images using camera and upload the 
+   images into our storage located in Firebase.
+8. We can access the images through the app anytime and any location as the images are stored remotely and accessible to 
+   the user.
+
+Below are the Screenshots of the Application:
