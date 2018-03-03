@@ -1,8 +1,13 @@
+ASE ICP-7
 Name : Aravind Sheri, Class_Id - 36, Team - 10-2
+Technical Partner - Name : Sharath, Class -id : 13, Team: 10-2
+Wiki Page Link - https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP%237-:-Firebase-Login-and-Storage-using-Ionic-Framework
 
 Problem Statement:
 1. Create a Firebase account enable authentication using email and password
 2. Make changes to the code to save image to the users respective account 
+
+Source Code Link - https://github.com/sheriaravind/ASE-ICP7/tree/master/Source
 
 Steps involved in creating the app:
 1. Created a new project(FirebaseImageLoad) in Firebase and added the web app to the project created in Brackets.
